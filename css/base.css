@@ -1,0 +1,32 @@
+:root {
+    --FF: "Fustat", sans-serif;
+    --bg: #1c1c1c;
+    --mainColor: #f3f3f3;
+    --secondaryColor: #B5B5B5;
+    --sb-track-color: #1196d2;
+    --sb-thumb-color: #6BAF8D;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: var(--FF);
+    font-weight: 400;
+}
+
+.container {
+    max-width: 1140px;
+    width: 100%;
+    height: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+body {
+    background: var(--bg);
+    color: var(--mainColor);
+    min-width: 320px;
+}
